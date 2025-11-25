@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1763963701,
+        "nama": "gunting",
+        "keterangan": "berbahaya",
+        "tanggal": "2025-11-24",
+        "jumlah": 14
+    },
+    {
+        "id": 1763964045,
+        "nama": "kapal",
+        "keterangan": "aman",
+        "tanggal": "2025-11-11",
+        "jumlah": 30
+    }
+]
